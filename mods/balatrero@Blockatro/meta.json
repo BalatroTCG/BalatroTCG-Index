@@ -1,0 +1,15 @@
+{
+  "title": "Blockatro",
+  "requires-steamodded": true,
+  "requires-talisman": false,
+  "categories": [
+    "Content",
+    "Miscellaneous"
+  ],
+  "author": "balatrero",
+  "repo": "https://github.com/balatrero/Blockatro",
+  "downloadURL": "https://github.com/balatrero/Blockatro/releases/download/v0.5.0/Blockatro.zip",
+  "folderName": "Blockatro",
+  "version": "0.5.0",
+  "automatic-version-check": false
+}
